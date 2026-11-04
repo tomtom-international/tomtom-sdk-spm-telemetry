@@ -11,7 +11,7 @@
 
 import PackageDescription
 
-let sdkVersion = "0.75.2"
+let sdkVersion = "0.75.3"
 
 let package = Package(
     name: "TomTomSDKTelemetryFrameworks",
@@ -27,7 +27,7 @@ let package = Package(
 )
 
 let modules: [Module] = [
-    Module("TomTomSDKTelemetryConfigProvider", sha: "8ed0aacdab57505acb1d7bb92ef4d1f9f6737d617f1fd8826aeca5890eeac991", version: "0.75.2", dependencies: [
+    Module("TomTomSDKTelemetryConfigProvider", sha: "b1a22b778268b0e2646e72ab9a54c01426b7c5a90a89295b584034a3d7c40376", version: "0.75.3", dependencies: [
         .corePackageModule("TomTomSDKCommon"),
         .corePackageModule("TomTomSDKLocationProvider"),
         .corePackageModule("TomTomSDKTelemetry"),
