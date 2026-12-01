@@ -11,28 +11,23 @@
 
 import PackageDescription
 
-let sdkVersion = "0.75.4"
+let sdkVersion = "0.76.1"
 
 let package = Package(
     name: "TomTomSDKTelemetryFrameworks",
     defaultLocalization: "en",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [ /* products are set later */ ],
     dependencies: [
         .package(url: "https://github.com/tomtom-international/tomtom-sdk-spm-core", exact: Version(stringLiteral: sdkVersion)),
-        .package(url: "https://github.com/apple/swift-protobuf.git", exact: "1.25.2"),
     ],
     targets: [ /* targets are set later */ ],
     swiftLanguageModes: [.v5]
 )
 
 let modules: [Module] = [
-    Module("TomTomSDKTelemetryConfigProvider", sha: "2436e5d388439429948a887949e94cf0e9654c03a489b8fe1e4c4c51a5727bd9", version: "0.75.4", dependencies: [
-        .corePackageModule("TomTomSDKCommon"),
-        .corePackageModule("TomTomSDKLocationProvider"),
+    Module("TomTomSDKTelemetryConfigProvider", sha: "2a3babdc8aece5c3acb773e89b98ac91d5d371518b9297ec0633e46536f2f59b", version: "0.76.1", dependencies: [
         .corePackageModule("TomTomSDKTelemetry"),
-        .corePackageModule("TomTomSDKRoute"),
-        .thirdpartyPackageModule("SwiftProtobuf", package: "swift-protobuf"),
     ]),
 ]
 

@@ -2,17 +2,17 @@
 
 The TomTomSDKTelemetryFrameworks package provides default provider for a Telemetry interface available in TomTomSDKCoreFrameworks.
 
-> Telemetry functionality for Maps SDK and Navigation SDK for iOS is only available upon request.[Contact us](https://developer.tomtom.com/tomtom-sdk-for-ios/request-access) to get started.
+> Telemetry functionality for Maps SDK and Navigation SDK for iOS is only available upon request.[Contact us](https://staging.docs.tomtom.com/tomtom-sdk-for-ios/request-access) to get started.
 
 ## Requirements
 
-1. Xcode 16.0+
+1. Xcode 26.0+
 1. Swift 5+
-1. Deployment target: iOS 14+
+1. Deployment target: iOS 16+
 
 ## Installation
 ### Getting access
-1. Because the artifacts for Telemetry SDK are private, you will need to [Contact us](https://developer.tomtom.com/tomtom-sdk-for-ios/request-access) to get access.
+1. Because the artifacts for Telemetry SDK are private, you will need to [Contact us](https://docs.tomtom.com/tomtom-sdk-for-ios/request-access) to get access.
 2. Once you have obtained access, go to [repositories.tomtom.com](https://repositories.tomtom.com) and log in with your account. Expand the user menu in the top-right corner, and select `Edit profile` → `Generate an Identity Token`. Copy the generated token and use it to specify your credentials in the `~/.netrc` file. If the `~/.netrc` file doesn’t exist, create one and add the following entries:
     * Replace the `USERNAME_PLACEHOLDER` with the login username or email you use for [repositories.tomtom.com](https://repositories.tomtom.com).
     * Replace the `IDENTITY_TOKEN_PLACEHOLDER` with the generated identity token.
@@ -44,7 +44,7 @@ The TomTomSDKTelemetryFrameworks package provides default provider for a Telemet
 1. Ensure you finished the [Getting access](#getting-access) steps.
 2. Add next line to your package dependencies in the `Package.swift` file:
     ```swift
-    .package(url: "https://github.com/tomtom-international/tomtom-sdk-spm-telemetry", exact: "0.75.4")
+    .package(url: "https://github.com/tomtom-international/tomtom-sdk-spm-telemetry", exact: "0.76.1")
     ```
     > We recommend using the `exact` version to have a consistent resolution.
 3. Add next required module to your target dependencies in the `Package.swift` file, e.g.:
@@ -55,12 +55,12 @@ The TomTomSDKTelemetryFrameworks package provides default provider for a Telemet
     ```swift
     let package = Package(
         name: "MyLibrary",
-        platforms: [.iOS(.v15)],
+        platforms: [.iOS(.v16)],
         products: [
             .library(name: "MyLibrary", targets: ["MyLibrary"]),
         ],
         dependencies: [
-            .package(url: "https://github.com/tomtom-international/tomtom-sdk-spm-telemetry", exact: "0.75.4")
+            .package(url: "https://github.com/tomtom-international/tomtom-sdk-spm-telemetry", exact: "0.76.1")
         ],
         targets: [
            .target(name: "MyLibrary", dependencies: [
